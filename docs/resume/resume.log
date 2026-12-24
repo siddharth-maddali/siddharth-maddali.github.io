@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.14.0 (TeX Live 2022/dev/Debian)  (format=lualatex 2026.1.30)  23 DEC 2026 22:24
+This is LuaHBTeX, Version 1.14.0 (TeX Live 2022/dev/Debian)  (format=lualatex 2026.1.30)  24 DEC 2026 14:55
  restricted system commands enabled.
 **resume.tex
 (./resume.tex
@@ -715,7 +715,7 @@ lic/fontawesome/FontAwesome.otf></usr/share/texmf/fonts/opentype/public/lm/lmmon
 o10-regular.otf></usr/share/texlive/texmf-dist/fonts/truetype/public/twemoji-col
 r/TwemojiMozilla.ttf></usr/share/texmf/fonts/opentype/public/lm/lmsans10-bold.ot
 f></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb>
-Output written on resume.pdf (2 pages, 53143 bytes).
+Output written on resume.pdf (2 pages, 53152 bytes).
 
 PDF statistics: 119 PDF objects out of 1000 (max. 8388607)
  91 compressed objects within 1 object stream
